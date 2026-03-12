@@ -23,7 +23,7 @@ This is a project of a Rolling Dice.
 
 ### Links
 
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [ROlling Dice Website](https://rollingdice-bay.vercel.app/)
 
 ## My process
 
